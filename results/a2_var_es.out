@@ -1,0 +1,8 @@
+B: VaR=257.8 ES=270.3 (3e6 yrs)
+alpha=1.01: VaR_A=1783.3 ES_A(RU)=177235 | VaR ratio=6.9 ES ratio=656 | naive-1e6yr ES_A=14109 naive ES ratio=52
+alpha=1.05: VaR_A=5432.8 ES_A(RU)=111913 | VaR ratio=21.1 ES ratio=414 | naive-1e6yr ES_A=127696 naive ES ratio=472
+alpha=1.1: VaR_A=6168.1 ES_A(RU)=65978 | VaR ratio=23.9 ES ratio=244 | naive-1e6yr ES_A=40707 naive ES ratio=151
+alpha=1.2: VaR_A=4530.0 ES_A(RU)=26378 | VaR ratio=17.6 ES ratio=98 | naive-1e6yr ES_A=22285 naive ES ratio=82
+alpha=1.33: VaR_A=2600.2 ES_A(RU)=9917 | VaR ratio=10.1 ES ratio=37 | naive-1e6yr ES_A=8366 naive ES ratio=31
+alpha=1.5: VaR_A=1340.3 ES_A(RU)=3615 | VaR ratio=5.2 ES ratio=13 | naive-1e6yr ES_A=4174 naive ES ratio=15
+alpha=1.8: VaR_A=594.4 ES_A(RU)=1064 | VaR ratio=2.3 ES ratio=4 | naive-1e6yr ES_A=1120 naive ES ratio=4

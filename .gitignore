@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+results/*.log
+paper/*.aux
+paper/*.log
+paper/*.out

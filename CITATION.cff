@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the preprint below."
+url: "https://github.com/incierto91/ranking-loss-totals"
+title: "ranking-loss-totals: code for 'Ranking risks from loss totals: the optimal error under heavy tails'"
+type: software
+authors:
+  - family-names: "Montiel"
+    given-names: "Mauricio"
+    affiliation: "Independent researcher"
+license: MIT
+repository-code: "https://github.com/incierto91/ranking-loss-totals"
+version: "1.0.0"
+date-released: "2026-12-01"
+keywords:
+  - risk ranking
+  - compound Poisson
+  - heavy tails
+  - stable distributions
+  - total variation
+  - operational risk
+preferred-citation:
+  type: article
+  title: "Ranking risks from loss totals: the optimal error under heavy tails"
+  authors:
+    - family-names: "Montiel"
+      given-names: "Mauricio"
+      affiliation: "Independent researcher"
+  year: 2026
+  month: 12
+  notes: "Preprint. DOI/URL: [URL_ZENODO]"
