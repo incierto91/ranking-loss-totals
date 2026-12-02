@@ -2,7 +2,7 @@
 
 Code that reproduces **every number** in the preprint
 
-> Mauricio Montiel, *Ranking risks from loss totals: the optimal error under heavy tails*, December 2026. [URL_ZENODO]
+> Mauricio Montiel, *Ranking risks from loss totals: the optimal error under heavy tails*, December 2026. https://doi.org/10.5281/zenodo.24740136
 
 This includes all Monte Carlo simulations, the constants of Proposition 3 certified in ball arithmetic, and a brute-force check of Theorem 1(a). The paper source is in `paper/main.tex` and the compiled PDF in `paper/main.pdf`.
 
