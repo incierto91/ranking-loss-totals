@@ -1,8 +1,12 @@
 # ranking-loss-totals
 
-Code that reproduces **every number** in the preprint
+Code that reproduces **every number** in the preprint *Ranking risks from loss totals: the optimal error under heavy tails*.
 
-> Mauricio Montiel, *Ranking risks from loss totals: the optimal error under heavy tails*, December 2026. https://doi.org/10.5281/zenodo.24740136
+Mauricio Montiel, Independent researcher · ORCID [0009-0007-3344-6243](https://orcid.org/0009-0007-3344-6243)
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24740142.svg)](https://doi.org/10.5281/zenodo.24740142) · Preprint: <https://doi.org/10.5281/zenodo.24740136> · Code (this repository, v1.0.0): <https://doi.org/10.5281/zenodo.24740142> · License: MIT (code), CC BY 4.0 (paper)
+
+**How to cite.** Montiel, M. (2026). *Ranking risks from loss totals: the optimal error under heavy tails* [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24740136
 
 This includes all Monte Carlo simulations, the constants of Proposition 3 certified in ball arithmetic, and a brute-force check of Theorem 1(a). The paper source is in `paper/main.tex` and the compiled PDF in `paper/main.pdf`.
 
@@ -85,13 +89,13 @@ Comments and docstrings inside the simulation scripts are in Spanish. Each scrip
 
 Exploratory scripts from earlier drafts and an external fines data set are not part of this repository, because no number in the final paper depends on them.
 
-## AI use
-
-**AI use.** The author set the goal and the standard of rigor and decided what to keep or discard. AI systems proposed the direction, derived the proofs, wrote the code and drafted the text; independent AI audits revised it. The author did not derive the proofs independently. Numerical results are reproducible with the released code. Errors are the author's responsibility. *Version 1 has not undergone human expert review.*
-
 ## License and citation
 
 - Code: MIT (see `LICENSE`).
 - Paper: CC BY 4.0.
-- To cite, see `CITATION.cff` or use GitHub's "Cite this repository".
+- To cite, use `CITATION.cff` (GitHub's "Cite this repository") or the preprint DOI above.
 - Contact: montiel.caos@gmail.com
+
+## Declarations
+
+AI tools were used extensively in this work, including to propose the direction, derive the proofs, write the code and draft the text; independent AI audits revised it. The author set the goal and the standard of rigor, decided what to keep and takes full responsibility for the content.
